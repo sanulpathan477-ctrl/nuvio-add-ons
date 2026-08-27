@@ -1,0 +1,22 @@
+{
+  "name": "Spidey's Providers",
+  "version": "1.0.0",
+  "scrapers": [
+    {
+      "id": "tamilmv",
+      "name": "TamilMV",
+      "description": "TamilMV provider for Nuvio.",
+      "version": "1.0.0",
+      "author": "User",
+      "supportedTypes": [
+        "movie"
+      ],
+      "filename": "src/providers/tamilmv.js",
+      "enabled": true,
+      "logo": "https://www.1tamilmv.band/uploads/monthly_2025_02/logo.png.bcc33561bc1d7345f7c6237a80238992.png",
+      "contentLanguage": [
+        "ta",
+        "en"
+      ],
+      "supportsExternalPlayer": true
+    }
